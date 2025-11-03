@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Data Spreadsheet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="content">
+    <div class="form">
+      <label for="name">Masukkan nama:</label>
+      <div class="name-input">
+        <input type="text" id="name" placeholder="misal: RAMA">
+        <button id="cariLaporan">Cari</button>
+      </div>
+
+      <label for="report_name" style="display:none;">Pilih Report:</label>
+      <div class="report_name-input">
+        <select id="report_name" style="display:none;">
+          <option value="">Pilih Report</option>
+          <!-- Opsi REPORT_NAME akan diisi oleh JavaScript -->
+        </select>
+      </div>
+      
+      <button id="tampilkan" style="display:none;">Tampilkan Data</button>
+    </div>
+    
+    <div id="data-container" class="table-container">
+       
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
